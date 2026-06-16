@@ -1,0 +1,64 @@
+<ion-card class="product-card" (click)="goToDetail()">
+  <!-- DISCOUNT BADGE -->
+  <div class="discount-badge">-25%</div>
+
+  <!-- WISHLIST -->
+  <ion-button
+    fill="clear"
+    class="wishlist-btn"
+    (click)="toggleWishlist($event)"
+  >
+    <ion-icon
+      [name]="isWishlisted ? 'heart' : 'heart-outline'"
+      [color]="isWishlisted ? 'danger' : 'medium'"
+    >
+    </ion-icon>
+  </ion-button>
+  <!-- PRODUCT IMAGE -->
+  <div class="image-wrapper">
+    <img [src]="product.image" [alt]="product.name" loading="lazy" />
+  </div>
+
+  <!-- CONTENT -->
+  <ion-card-content>
+    <!-- CATEGORY -->
+    <p class="category">
+      {{ product.category_id }}
+    </p>
+
+    <!-- TITLE -->
+    <h3 class="product-title">
+      {{ product.name }}
+    </h3>
+
+    <!-- RATING -->
+    <div class="rating-row">
+      <div class="stars">
+        <ion-icon name="star" *ngFor="let star of [1, 2, 3, 4]"> </ion-icon>
+
+        <ion-icon [name]="product.rating >= 4.5 ? 'star' : 'star-half'">
+        </ion-icon>
+      </div>
+
+      <span class="rating-text">
+        {{ product.rating }}
+      </span>
+    </div>
+
+    <!-- PRICE -->
+    <div class="price-row">
+      <div class="price-section">
+        <span class="new-price"> ₹{{ product.price }} </span>
+
+        <span class="old-price"> ₹{{ product.price + 2000 }} </span>
+      </div>
+    </div>
+
+    <!-- ADD TO CART -->
+    <ion-button expand="block" class="cart-btn" (click)="addToCart($event)">
+      <ion-icon slot="start" name="cart-outline"> </ion-icon>
+
+      Add to Cart
+    </ion-button>
+  </ion-card-content>
+</ion-card>

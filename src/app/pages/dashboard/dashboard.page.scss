@@ -1,0 +1,57 @@
+ion-content {
+  --background: #0d1117;
+}
+
+.dashboard-container {
+  padding: 20px;
+}
+
+.header h2 {
+  color: white;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.header p {
+  color: #8b949e;
+}
+
+.balance-card {
+  margin-top: 20px;
+  background: #161b22;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.balance-card span {
+  color: #8b949e;
+}
+
+.balance-card h1 {
+  color: #00d26a;
+  margin-top: 10px;
+  font-size: 32px;
+}
+
+.stats-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.stat-card {
+  background: #161b22;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  color: white;
+  font-size: 24px;
+}
+
+.stat-card p {
+  color: #8b949e;
+}

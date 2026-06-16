@@ -1,0 +1,33 @@
+<ion-content [fullscreen]="true">
+  <div class="login-container">
+    <div class="logo-section">
+      <img src="assets/logo.png" alt="Aurum" />
+      <h1>Aurum Trade</h1>
+      <p>Welcome Back</p>
+    </div>
+
+    <div class="login-card">
+      <h2>Login</h2>
+
+      <ion-item lines="none">
+        <ion-input [(ngModel)]="email" placeholder="Email"> </ion-input>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-input
+          [(ngModel)]="password"
+          type="password"
+          placeholder="Password"
+        >
+        </ion-input>
+      </ion-item>
+
+      <ion-button expand="block" class="login-btn" (click)="login()">
+        Login
+      </ion-button>
+      <div class="extra-links">
+        <a>Forgot Password?</a>
+      </div>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,53 @@
+<ion-content [fullscreen]="true">
+  <div class="login-container">
+    <div class="logo-section">
+      <img src="assets/logo.png" alt="Aurum" />
+      <h1>Aurum Trade</h1>
+      <p>Create Your Account</p>
+    </div>
+
+    <div class="login-card">
+      <h2>Register</h2>
+
+      <ion-item lines="none">
+        <ion-input [(ngModel)]="name" placeholder="Full Name"> </ion-input>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-input [(ngModel)]="email" type="email" placeholder="Email Address">
+        </ion-input>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-input [(ngModel)]="phone" type="tel" placeholder="Mobile Number">
+        </ion-input>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-input
+          [(ngModel)]="password"
+          type="password"
+          placeholder="Password"
+        >
+        </ion-input>
+      </ion-item>
+
+      <ion-item lines="none">
+        <ion-input
+          [(ngModel)]="confirmPassword"
+          type="password"
+          placeholder="Confirm Password"
+        >
+        </ion-input>
+      </ion-item>
+
+      <ion-button expand="block" class="login-btn" (click)="register()">
+        Create Account
+      </ion-button>
+
+      <div class="extra-links">
+        <a routerLink="/login"> Already have an account? Login </a>
+      </div>
+    </div>
+  </div>
+</ion-content>

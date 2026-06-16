@@ -1,0 +1,35 @@
+<ion-content [fullscreen]="true">
+  <div class="dashboard-container">
+    <div class="header">
+      <h2>Welcome {{ dashboardData.name }}</h2>
+      <p>Trading Dashboard</p>
+    </div>
+
+    <div class="balance-card">
+      <span>Total Balance</span>
+      <h1>₹ {{ dashboardData.wallet_balance }}</h1>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>{{ dashboardData.active_trades }}</h3>
+        <p>Active Trades</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>0</h3>
+        <p>Closed Trades</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>0</h3>
+        <p>Signals</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>₹ {{ dashboardData.total_profit }}</h3>
+        <p>Total Profit</p>
+      </div>
+    </div>
+  </div>
+</ion-content>
